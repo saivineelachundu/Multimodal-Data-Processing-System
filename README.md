@@ -188,4 +188,16 @@ This project template is provided as-is. Add a `LICENSE` file if you intend to o
 * LocalStorage key used by the app: `gemini-chat-history`
 * Main entry: `src/App.tsx` and `src/hooks/useChat.ts`
 
+## Outputs
+
+<img width="2538" height="1410" alt="Screenshot 2025-11-09 084759" src="https://github.com/user-attachments/assets/641528aa-bc73-4aba-932b-7f51288a865b" />
+<img width="2498" height="1409" alt="Screenshot 2025-11-09 084952" src="https://github.com/user-attachments/assets/081c8d0b-7a1a-40f6-ac88-dde3c735e8a6" />
+<img width="2501" height="1374" alt="Screenshot 2025-11-09 085044" src="https://github.com/user-attachments/assets/f3e3e222-590d-4298-9650-40ea4e57774d" />
+<img width="2504" height="1370" alt="Screenshot 2025-11-09 085153" src="https://github.com/user-attachments/assets/e8a9e206-8f11-4172-b2f0-0e88a19bdbed" />
+
+
+
+
+
+
 
